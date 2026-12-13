@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="es" data-theme="paper"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Jardín vivo · Umbral</title><meta name="description" content="Gira los lirios ASCII, ajusta la floración y descarga tu propia lámina."><link rel="canonical" href="https://deivis44.github.io/jardin/vivo/"><meta property="og:type" content="website"><meta property="og:site_name" content="Umbral"><meta property="og:locale" content="es_CO"><meta property="og:title" content="Jardín vivo · Umbral"><meta property="og:description" content="Gira los lirios ASCII, ajusta la floración y descarga tu propia lámina."><meta property="og:url" content="https://deivis44.github.io/jardin/vivo/"><meta property="og:image" content="https://deivis44.github.io/artwork/umbral.png"><meta property="og:image:alt" content="Umbral, un sendero entre flores dibujado con caracteres azules."><link rel="alternate" type="application/rss+xml" title="Umbral" href="/rss.xml"><link rel="icon" href="/mark.svg" type="image/svg+xml"><script>(function(){const availableThemes = ["paper","ink","electric","phosphor"];
+
+      const root = document.documentElement;
+      root.dataset.enhanced = '';
+      root.dataset.motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'active';
+      try {
+        const saved = localStorage.getItem('umbral-theme');
+        if (availableThemes.includes(saved)) root.dataset.theme = saved;
+        if (root.dataset.motion === 'active' && localStorage.getItem('umbral-motion') === 'paused') root.dataset.motion = 'paused';
+      } catch {}
+    })();</script><link rel="stylesheet" href="/_astro/Icon.CAewCqR7.css"><style>living-garden[data-astro-cid-zuyuy42l]{min-width:0;display:block}.garden-plate[data-astro-cid-zuyuy42l]{background:var(--garden-stock);color:var(--garden-ink);border:1px solid var(--garden-hairline);margin:0;padding:clamp(.7rem,1.35vw,1.2rem)}.plate-header[data-astro-cid-zuyuy42l],.plate-footer[data-astro-cid-zuyuy42l]{font:.65rem/1.4 var(--mono);letter-spacing:.07em;justify-content:space-between;align-items:center;gap:.35rem .6rem;display:flex}.plate-header[data-astro-cid-zuyuy42l]{text-transform:uppercase;padding-bottom:.65rem}.plate-footer[data-astro-cid-zuyuy42l]{padding-top:.65rem}.plate-header[data-astro-cid-zuyuy42l] i[data-astro-cid-zuyuy42l]{border:1px solid;width:.37rem;height:.37rem;margin:0 .45rem .04rem 0;display:inline-block}.garden-stage[data-astro-cid-zuyuy42l]{isolation:isolate;border-block:1px solid var(--garden-hairline);place-items:center;height:clamp(28rem,67svh,58rem);display:grid;position:relative;overflow:hidden;container-type:size}.garden-stage[data-astro-cid-zuyuy42l]:before,.garden-stage[data-astro-cid-zuyuy42l]:after{content:"";pointer-events:none;background:linear-gradient(var(--garden-hairline) 0 0) 0 0 / 8px 1px, linear-gradient(var(--garden-hairline) 0 0) 0 0 / 1px 8px, linear-gradient(var(--garden-hairline) 0 0) 100% 100% / 8px 1px, linear-gradient(var(--garden-hairline) 0 0) 100% 100% / 1px 8px;background-repeat:no-repeat;position:absolute;inset:.55rem}.garden-stage[data-astro-cid-zuyuy42l]:after{transform:scaleX(-1)}[data-astro-cid-zuyuy42l][data-immersive] .garden-stage[data-astro-cid-zuyuy42l]:focus-visible{outline-offset:-4px}canvas[data-astro-cid-zuyuy42l]{visibility:hidden;pointer-events:none;width:100%;height:100%;display:block;position:absolute;inset:0}.art-fallback[data-astro-cid-zuyuy42l]{inline-size:calc(var(--columns) * .6em);block-size:calc(var(--rows) * 1em);white-space:pre;font:400 min(calc(100cqw / var(--columns) / .6), calc(100cqh / var(--rows))) / 1 var(--mono);font-kerning:none;font-variant-ligatures:none;letter-spacing:0;user-select:none;margin:0}.tall[data-astro-cid-zuyuy42l]{display:none}living-garden[data-astro-cid-zuyuy42l][data-renderer=webgl] canvas[data-astro-cid-zuyuy42l]{visibility:visible}living-garden[data-astro-cid-zuyuy42l][data-renderer=webgl] .art-fallback[data-astro-cid-zuyuy42l]{visibility:hidden}@media (width<=50rem){.garden-stage[data-astro-cid-zuyuy42l]{height:clamp(22rem,111vw,35rem)}}living-garden[data-astro-cid-zuyuy42l][data-immersive]{width:100%;height:100%}[data-astro-cid-zuyuy42l][data-immersive] .garden-plate[data-astro-cid-zuyuy42l]{border:0;height:100%;padding:0}[data-astro-cid-zuyuy42l][data-immersive] .garden-stage[data-astro-cid-zuyuy42l]{border:0;height:100%}[data-astro-cid-zuyuy42l][data-immersive] .garden-stage[data-astro-cid-zuyuy42l]:before,[data-astro-cid-zuyuy42l][data-immersive] .garden-stage[data-astro-cid-zuyuy42l]:after{display:none}[data-astro-cid-zuyuy42l][data-immersive][data-renderer=webgl] .garden-stage[data-astro-cid-zuyuy42l]{cursor:grab;touch-action:none}[data-astro-cid-zuyuy42l][data-immersive] .garden-stage[data-astro-cid-zuyuy42l][data-dragging]{cursor:grabbing}@container (width<=579px){.wide[data-astro-cid-zuyuy42l]{display:none}.tall[data-astro-cid-zuyuy42l]{display:block}}
+</style><link rel="stylesheet" href="/_astro/vivo.B6YzMNAX.css"></head><body data-random-targets="[]" data-theme-labels="{&quot;paper&quot;:&quot;Paper&quot;,&quot;ink&quot;:&quot;Ink&quot;,&quot;electric&quot;:&quot;Electric&quot;,&quot;phosphor&quot;:&quot;Phosphor&quot;}"><main class="room" data-garden-room data-astro-cid-v4boq2kr><div class="field" data-astro-cid-v4boq2kr><living-garden data-renderer="static" data-immersive data-astro-cid-zuyuy42l="true"><figure class="garden-plate" data-theme-transition data-astro-cid-zuyuy42l><figcaption class="plate-header visually-hidden" data-astro-cid-zuyuy42l><span lang="en" data-astro-cid-zuyuy42l><i aria-hidden="true" data-astro-cid-zuyuy42l></i> The Living Garden</span><span data-astro-cid-zuyuy42l>FIG. 01</span></figcaption><div class="garden-stage" role="img" aria-label="Ramo tridimensional de lirios formado por caracteres ASCII, con pétalos abiertos, capullos y tallos que se mecen suavemente." aria-describedby="garden-gestures" data-garden-stage data-astro-cid-zuyuy42l><pre class="art-fallback wide" style="--columns:132;--rows:63" aria-hidden="true" data-astro-cid-zuyuy42l>                                                          :
+                                                         x@+                ;%:   ,
+                                                        +@&amp;@;             :=#X%: :;
+                                                        @@@@*        :*:  =&amp;@@&amp;- ,,
+                                                        ,Xx*.      ;:x*x*,:##&amp;#x:;.
+                                                         ,=-.     -x*+XXx+,x*%=;,,
+                                                         :;;xx=:,-;x**+x-=:,,,..
+                                                         *XX%%xxX;*;++%X;*===,
+                                                          ;XXxXX-+:=%+x:&amp;*;+-:=:
+                                                          ;=#%%X++-++x;#-+%;++xx:
+                                                          ;Xxx**=:x:+*#;*%-X;x***:          ,*:
+                                                        :-XXxxxx+=:%Xx:*#*x-X%X;,  ;;; *: ,;X%*
+                                        :+;:##%&amp;*      :XXXXXXxXxx,xx+*%+X=x*x;     -%&amp;%#;-xxx;
+                                    ,,,:x-&amp;#&amp;&amp;&amp;+      ;%X%XXxxxxxx+--&amp;x*%###Xxx%;     @x+;+=;*,
+                                   :;x==-++#%&amp;&amp;=      :-:;:xxXxx*x*XXxxxxXxXXX*x:     ;@;+=:,,
+                                  -=x%#-+x%#%@+;           --::-%#XX%xX#%XxXXXxx*    -=-%+@+,;
+                                 *X#x&amp;;xx*XXX%%##:         X-  ;-%XXXx*X;;X%%X***:  -+:,:@&amp;@X
+                                 :=X*x%x*x*+###&amp;#&amp;=        |-   :XxXxx;: =    ,--  /x   \*x+*;     *@:
+                                   =+**xx#%&amp;=&amp;-+;: ,.      |*    ;*X*;,  -        /X   --+:  ,    :*&amp;@;
+                            ++@@#x,-#-&amp;##&amp;&amp;*;,      ,,::,, /-    ,*=####&amp;=    :=;*X;  /% -#@@@#: @@@@@@=
+                            ;&amp;&amp;&amp;%+%X*#%#%##x,X         ..,..|     |*#%%#X#+=-&amp;&amp;&amp;%XX%- -/  :*&amp;@&amp;@+@&amp;@&amp;&amp;#:.
+                             +#%X%&amp;&amp;%++:-&amp;&amp;; \-        ;-:,:,     |x&amp;#X&amp;X%@@@@xx%%#%X*=,    =@@@&amp;@@@%@**; :-
+                              ;&amp;X#xX;=X.  -   -\           ..,.../-@#%x%%%X#%=--+&amp;XXx;,*,    *&amp;@*#%*%*=-+;-*
+                               +@@@=@@*::     \#            --;@@@&amp;&amp;%%Xx;=-+X%*x&amp;%=+#%-*+,,,,;+@--=*%;x#++ ,-;
+                          :-,=:#&amp;@%&amp;#;%&amp;=;     \-         :&amp;&amp;#%%XXXXxxx==;:+X%##X;-:x==--    =&amp;@&amp;:=%x&amp;-;x*:*;X
+                             *#*++  =&amp;@@@x   ;; -\       ;#@&amp;&amp;####%%*++-,x=%x&amp;%%;*X*;;%%+-  ;@@@&amp;;=%%&amp;%XX+: +,
+                             :     -&amp;#&amp;&amp;&amp;@+=&amp;#++=+=-       -=#XXxXXXx*;,-:Xx%%x*X;=*-+=%%x--&amp;@&amp;@&amp;&amp;=@&amp;@&amp;%xX-,-:
+                           ;-@*@@&amp;#&amp;#X%&amp;@@@&amp;&amp;@&amp;@&amp;@@#        \++#XXXX*+=;*;=x%&amp;@%x**;x*%-%#*#@@@@&amp;#+&amp;@@@@@&amp;%+,
+                           &amp;##&amp;X*x**;++-%#%##&amp;&amp;&amp;#&amp;-+=;      |; +&amp;&amp;%*-+=;;x**x*+%*+*x;%*:X&amp;-x,;=-&amp;&amp;&amp;@&amp;@&amp;@&amp;@&amp;-
+                           =#@%#***=#x-%;%%@&amp;&amp;&amp;&amp;@*##X%       ;  ;x@XX%x#%x*xx;==X&amp;#+XX+::|-/     x@@@+@@@@&amp;:
+                           ;##x;X&amp;X#xX*;;-%#%#%&amp;+,:%;,       x  -+&amp;XXX#%XXX*x%*XxX&amp;&amp;==, /#/  ,.,.=&amp;&amp;&amp;; *x=;,
+                            :@++x#xX&amp;&amp;X-+;X##&amp;&amp;@:,:|;        ; ;,@%%%&amp;%#@&amp;##%#@#XX&amp;+%: /-|,:,,,, +@&amp;x,
+                             -xX+*&amp;%=x*:-+=X%@&amp;@&amp; .+%\   ;;;,|..+%XX#Xx%&amp;@%##%%&amp;XX%#  /-,,.      X;:
+                              +X%XX*#--%+@&amp;@&amp;&amp;&amp;@@*:.,\    =@%x*==%X%XX%++@@@#%X#%X*,  -*,        ;
+                             ;##x*x&amp;xXX+#####@&amp;&amp;##=: :\    ;=##X##XX,:., ;:;&amp;XxxX*,:=+:=
+                             =#@&amp;%@&amp;&amp;X%@&amp;@@@&amp;##&amp;#&amp;#X ,.,.    -*%-,,,::::,:,,,;%%xx;*&amp;x%*
+                             ;%%%&amp;&amp;&amp;#&amp;&amp;&amp;&amp;&amp;&amp;@;;+:;;.:.....,.  /-=-;,,,,,,..,,.,,;+=&amp;&amp;X==
+                              ;;:;:@#@@&amp;@@@= ,,:::;;.,,,,,,,:*@@=;;:.,.:::.,.: +%@@#&amp;+
+                                   +%###%&amp;-   .,:,-=X,,::::;+@&amp;@&amp;=:*x:.,.,;,.=x=#&amp;##-
+                                    ;####=     .;;,++#@@@@@#@@@@#@@@@@@*,=,:x+@=;&amp;::
+                                     :;#-        ;.:+++@&amp;@=x*%%=x+&amp;@&amp;@&amp;:,x:-+=, |:...:
+                                       ; *-%*;;  \.:,--+@#x+%*;%=#%@@@-Xx:--:-;=,:,.           -
+                                           :+X#&amp;#*.,,,.;&amp;&amp;XxX*X--X%&amp;&amp;:=;;-.,.,.....        ;*=;
+                                              :+=&amp;x::::@@@%%X@+*#*@@@*-;::::,:,,.,      -&amp;X-
+                                               ;:*XX;:&amp;@&amp;@&amp;%%@#&amp;%@&amp;@&amp;@-;,,...,..:-X@&amp;=&amp;@-  ;*%%&amp;x**+
+                                                  ,;-x*+;+;@@@@@@*+=--;+++, ||;@%@+++*-x&amp;@@#*;
+                                           :;+,     ::,;,;--&amp;@&amp;@&amp;-::,,;--/ :;*X%&amp;+=%X%&amp;%;;
+                                              =X*;.. ,;--=-:=@@&amp;,,|;,;,=,|;=xX=%+@%#+;
+                                               ;;-=X,,.:=,:,,:,,.,.,.,..,+-=:x-#-+; ;;;;;
+                                                 ==+%#-,:;,:,:,,,,,,,:.,;-,::---;,-=;;,,;-
+                                          ..,.,... :-=&amp;+.....,.,,.......,,..:,:=+#*;
+                                                 ,.,,:-=,,,:,,,:,,.,::,:,,,;=*@*-
+                                                     ..:,..,.,.,.:..,,,,.,,+&amp;+:
+                                                       .,::;:;,,,,,,,::,,,+@:
+                                                         :.,,:,,.,...,.,,*x
+                                                          ,;,::;:;::,:,:|:
+                                                           ,;,,,:;:,,,,;/
+                                                            ,:;:,;:::,,;/
+                                                              .|.,.,..-/
+                                                              ||,:,,|,:/
+                                                              |\-----./
+                                                                ---- ,.
+</pre><pre class="art-fallback tall" style="--columns:77;--rows:58" aria-hidden="true" data-astro-cid-zuyuy42l>                              :*;            ;#;:+
+                             ;-&amp;%:          ;@++&amp;@;
+                             =&amp;@#=:      =; %@@&amp;@@-
+                             ,=*=:,   ,X*xxx:##@&amp;#:
+                              .,:,   -**+%x=;;*#X+,
+                             ,=;+;=,-+**=*-=,:::..
+                             *x%%%x;-+=++%;-X*-:
+                             ,XXXx+*-=*XX;&amp;=::-=**,
+                              :&amp;%%X+-+xX-&amp;;;+x;*XX**,
+                             ;xx*x*--+;+#;:*x%;X***:       ,#&amp;&amp;:
+                      :;   :;XXXxXxx;-X#x=*X=+xX%-,       ;@&amp;@%:
+              ,,,%-;###x  ,XX%XXxx*xx*:##X**XXxx*;        ,%%X.
+            ,:.;+x###&amp;+   +%XXxXxxxxx*XxXXxXX##%xX;       ;-.,
+           ,:X*X;x+#%@=     :;:X;;xXXxXXxxx%XXxxxx+       -/
+          ;**+&amp;+*=X#%&amp;=-        \x;#%X%Xx%#%X%%Xxxx:     --
+          +**#=**%;:%####;       - -xxXx*;,,;,::,:*;     X        +-
+           +&amp;X#XX=%@&amp;&amp;&amp;=*;,:.    = :x=+=:   ;           -,       =@@@
+            ;&amp;#%##&amp;+/      .,:,. =  :X%%;%:/X    ,==;  /x=%%=; ;+@&amp;@&amp;*=
+           -%&amp;@#&amp;&amp;+ \x      .,:;,;   @##&amp;%%+|:=@@&amp;%%%&amp; -:x@@@@@x@@@@@#;
+            =: ;;#-  --      ,.,::. =@%X#%x&amp;&amp;@Xx%XX%XXX|:.=@&amp;@&amp;@&amp;@#&amp;X+: ::
+                 -;   %        ..,.;+@%%XXX@&amp;===;#X#X%X*%*-x@@%x&amp;%xX-=%@-*;
+               =;     \-      :==&amp;#&amp;#%XX:+-=x+*;#=-;x#X@&amp;%&amp;:+@#+=-#++=%%-,+,
+             :=@+      -\   -*&amp;#%%X%XXx+*;=X+#;&amp;*-=:==%@-&amp;=*@@@;:#*#*%XX**-+
+            =&amp;&amp;&amp;&amp;-     |*-;:%&amp;##%#%#Xx+=.,X-X*x+;X:+x=X+&amp;+=@&amp;@#+:X%#+X+*- =;
+         ;;:X&amp;@@@@*@@@@@@##%:=&amp;#XXXXXXx-=,+X**+@#;*+X&amp;+*=*@@@@@&amp;x*@@@+x#-*::
+    ;=&amp;&amp;X%%*=-X#&amp;&amp;%##&amp;&amp;&amp;&amp;=%@=  =#%xXx+==,*+x=**xxX-*+XxX-*&amp;@&amp;&amp;&amp;%*@&amp;@&amp;@##%#*
+    &amp;&amp;&amp;***==-**x%##@&amp;@&amp;@+&amp;=@@=  :x@@X+*x;+#x*+***XX=%#%x=*+-+-@&amp;@@@@@@@@@@+
+    -##XXX*%+-==xX##%#&amp;+-#%&amp;-     -@X%X%#%X+xx*+++x@xXX:;--    +&amp;@&amp;&amp;+@&amp;@&amp;x:
+    ;+;xx&amp;X+X*-=;X%##&amp;=,;,-,      *@%%%&amp;%#%#*x%XX%%@=&amp;##+\ ,,,,=@@@%: ;-;:
+     ;**XxX=+++x+xx#&amp;@+,,X;-      &amp;%X##X%@#%%%%@XXx@= ++:,.,., =&amp;#,,
+      :@*xx-;-**%&amp;@&amp;@@@*: -#\ ;%@#%X%%XX#@@&amp;#&amp;%##%X#,:,;,,     **:
+      -x-xX%+XX&amp;###&amp;&amp;&amp;#&amp;=: :-   =Xx%xX-,:;;+&amp;#xXXX+,...;=-
+     ;#&amp;X%@&amp;x%@&amp;&amp;@@&amp;#&amp;&amp;&amp;#&amp;;,-,   =-+,,,:,:,:-=XXxX*:=-**+
+      ;X%&amp;&amp;##@#&amp;&amp;@&amp;-:;;;:+,,.,.. :x;;,.,,,.=.,,:xX;&amp;=%=%;
+       :: ;&amp;#@&amp;@@x; .,,,. .,,,,::@@+=+,::,,;:,.,.X@+#@&amp;=
+          ;=%#%##:   ..:,.*::::;&amp;@&amp;@;:,;,,,:*; -=&amp;&amp;&amp;X&amp;-
+            ;###-      ::;@@@@@@@@%@@@@@@@:-=:+/;-#x;,,,
+             :--        :.+@&amp;%XX%++x&amp;@&amp;@&amp;-.,.,...:|..,       ;:;
+                =*X@%+; |-;+%*X#-+=*&amp;@@@-,,:.,,,,,,:.     ;=;;
+                   ,:XxX-;;+#XxX#*;%X@&amp;=..,,:,.,....   ;+-:
+                      .=+=%@@%XX%XX+@@@@;;:,;:,:,,.. ;=,
+                ;++x*-  .;#@&amp;@%&amp;&amp;@%@&amp;@&amp;@&amp;-:=X::,.,,-X=%x-
+                 ,:::X&amp;+-:,,;:*@@@@@,*=+;=+**=+%-=x%+;
+                     ,-;-X=-.:;@&amp;@&amp;:,-.;-;,+*%--+#X=      ;+-;,
+                        .=*==:::&amp;#,,:;,,,,,+=+*-X;   -*#*=:
+                          .,++,,.,...,.,.,.;=-,-,:;&amp;#+,
+                            .,,,,,.,,,,,.,,--:,,;:,,.
+                             ......,.,.,.,,..:,,.
+                             ..:,,,:,,,,.,.:,,.
+                               ..,.:,,,,...,..
+                                 :-:::::,,,,.
+                                 \;;,::,.,.|/
+                                  \::;;:,,,|
+                                  \:,::,..:/
+                                   \,:,,.,:/
+                                   \|,...-|
+                                   |\-----/
+                                     ..</pre><canvas aria-hidden="true" data-astro-cid-zuyuy42l></canvas><span class="trail" data-dither-trail aria-hidden="true" data-astro-cid-zuyuy42l></span></div></figure></living-garden><script type="module" src="/_astro/LivingGarden.astro_astro_type_script_index_0_lang.DKtU3Gki.js"></script></div><header class="room-bar" data-astro-cid-v4boq2kr><a class="room-back" href="/" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-arrow-left"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+ Portada</a><h1 data-astro-cid-v4boq2kr>Jardín vivo <span aria-hidden="true" data-astro-cid-v4boq2kr>/ taller de láminas</span></h1><div class="room-preferences" data-astro-cid-v4boq2kr><label data-astro-cid-v4boq2kr><span class="visually-hidden" data-astro-cid-v4boq2kr>Tema visual</span><select data-theme-select data-astro-cid-v4boq2kr><option value="paper" data-astro-cid-v4boq2kr>Paper</option><option value="ink" data-astro-cid-v4boq2kr>Ink</option><option value="electric" data-astro-cid-v4boq2kr>Electric</option><option value="phosphor" data-astro-cid-v4boq2kr>Phosphor</option></select></label><button type="button" class="icon-button room-button" data-motion-toggle aria-label="Pausa de movimiento" aria-pressed="false" hidden data-astro-cid-v4boq2kr><span data-pause-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-pause"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" />
+</svg>
+</span><span data-play-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-play"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></button><button type="button" class="icon-button room-button" data-fullscreen aria-label="Pantalla completa" title="Pantalla completa" aria-pressed="false" hidden data-astro-cid-v4boq2kr><span data-expand-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-maximize-2"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 3h6v6" />
+  <path d="m21 3-7 7" />
+  <path d="m3 21 7-7" />
+  <path d="M9 21H3v-6" />
+</svg>
+</span><span data-contract-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-minimize-2"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m14 10 7-7" />
+  <path d="M20 10h-6V4" />
+  <path d="m3 21 7-7" />
+  <path d="M4 14h6v6" />
+</svg>
+</span></button></div><button type="button" data-save-bouquet aria-label="Guardar lámina PNG" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-download"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg>
+ Guardar PNG</button></header><div class="instrument" data-astro-cid-v4boq2kr><p role="status" data-export-status data-astro-cid-v4boq2kr></p><p id="garden-gestures" class="guidance" data-astro-cid-v4boq2kr><span data-mouse-hint data-astro-cid-v4boq2kr>Arrastra para girar · rueda para acercar</span><span data-touch-hint data-astro-cid-v4boq2kr>Desliza para girar · pellizca para acercar</span><span class="visually-hidden" data-astro-cid-v4boq2kr>También puedes usar flechas, más, menos e Inicio con la lámina enfocada.</span></p><div class="console" aria-label="Controles del jardín" data-astro-cid-v4boq2kr><div class="camera-group" role="group" aria-label="Cámara" data-astro-cid-v4boq2kr><button type="button" class="icon-button" data-camera="left" aria-label="Girar a la izquierda" title="Girar a la izquierda" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-rotate-ccw"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+</svg>
+</button><button type="button" class="icon-button" data-camera="right" aria-label="Girar a la derecha" title="Girar a la derecha" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-rotate-cw"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+</svg>
+</button><button type="button" class="icon-button" data-camera="out" aria-label="Alejar" title="Alejar" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-minus"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+</svg>
+</button><button type="button" class="icon-button" data-camera="in" aria-label="Acercar" title="Acercar" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-plus"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</button><button type="button" class="icon-button" data-camera="reset" aria-label="Restablecer encuadre" title="Restablecer encuadre" data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-scan"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+</svg>
+</button><output data-zoom-output aria-label="Nivel de ampliación" aria-live="off" data-astro-cid-v4boq2kr>100 %</output></div><div class="bloom-group" role="group" aria-label="Floración" data-astro-cid-v4boq2kr><button type="button" class="icon-button" data-bloom-replay aria-label="Reproducir floración" title="Reproducir floración" aria-pressed="false" data-astro-cid-v4boq2kr><span data-start-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-play"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span><span data-stop-glyph data-astro-cid-v4boq2kr><!-- @license lucide-static v1.88.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-pause"
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" />
+</svg>
+</span></button><label for="bloom" data-astro-cid-v4boq2kr>Floración</label><input id="bloom" data-bloom-range type="range" min="0" max="100" value="100" aria-valuetext="100 % de floración" data-astro-cid-v4boq2kr></div></div></div><p class="static-note" data-astro-cid-v4boq2kr>Lámina ASCII estática</p></main></body></html><script type="module">var e=document.documentElement,t=JSON.parse(document.body.dataset.themeLabels??`{}`),n=[...document.querySelectorAll(`[data-theme-choice]`)],r=document.querySelector(`[data-theme-select]`),i=document.querySelector(`[data-active-theme]`),a=document.querySelector(`[data-motion-toggle]`),o=matchMedia(`(prefers-reduced-motion: reduce)`),s=e.dataset.motion===`paused`;function c(a){if(Object.hasOwn(t,a)){e.dataset.theme=a;for(let e of n)e.setAttribute(`aria-pressed`,String(e.dataset.themeChoice===a));r&&(r.value=a),i&&(i.textContent=t[a])}}function l(e){if(e&&Object.hasOwn(t,e)){c(e);try{localStorage.setItem(`umbral-theme`,e)}catch{}}}function u(){let t=o.matches?`reduced`:s?`paused`:`active`;e.dataset.motion=t,a&&(a.setAttribute(`aria-pressed`,String(t!==`active`)),a.disabled=t===`reduced`,a.title=t===`reduced`?`Movimiento reducido por tu sistema`:`Pausar o reanudar el movimiento`)}function d(){try{let e=localStorage.getItem(`umbral-theme`);e&&c(e),s=localStorage.getItem(`umbral-motion`)===`paused`}catch{}u()}c(e.dataset.theme??`paper`),d();for(let e of n)e.addEventListener(`click`,()=>l(e.dataset.themeChoice));r?.addEventListener(`change`,()=>l(r.value)),a?.addEventListener(`click`,()=>{s=!s;try{localStorage.setItem(`umbral-motion`,s?`paused`:`active`)}catch{}u()}),o.addEventListener(`change`,u),window.addEventListener(`pageshow`,d),window.addEventListener(`storage`,d);function f(t){let n=t;e.dataset.motion!==`active`&&n.viewTransition?.skipTransition()}window.addEventListener(`pageswap`,f),window.addEventListener(`pagereveal`,f);</script><script type="module">var e=document.querySelector(`[data-garden-room]`),t=e?.querySelector(`[data-fullscreen]`),n=e?.querySelector(`[data-motion-toggle]`);n&&(n.hidden=!1),t&&document.fullscreenEnabled&&document.documentElement.requestFullscreen&&(t.hidden=!1,t.addEventListener(`click`,async()=>{try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch{t.hidden=!0}}),document.addEventListener(`fullscreenchange`,()=>{let e=!!document.fullscreenElement;t.setAttribute(`aria-pressed`,String(e)),t.title=e?`Salir de pantalla completa`:`Pantalla completa`}));</script>
