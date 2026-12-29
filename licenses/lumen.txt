@@ -1,0 +1,29 @@
+The MIT License
+
+Copyright (c) VisualAtlas contributors and LUMEN contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+LUMEN Share incorpora código de VisualAtlas, de beneb85 y los colaboradores de VisualAtlas.
+https://github.com/beneb85/visual-atlas
+Revisión base: 3be5e738fc1257ec931d5bed77b8f74d18a64298.
+El README de VisualAtlas declara que el código de la aplicación está bajo licencia MIT.
+Esta revisión no proporciona un archivo de licencia o un aviso de copyright para la aplicación.
+Deivis44 mantiene las adaptaciones de LUMEN. El texto MIT adjunto cubre el código de la aplicación. Consulta el repositorio para las atribuciones.
+Three.js r169 conserva su aviso y licencia en assets/three-LICENSE.txt en la exportación.
+Manrope variable conserva el aviso de sus autores y la SIL Open Font License 1.1 en assets/manrope-OFL.txt.
